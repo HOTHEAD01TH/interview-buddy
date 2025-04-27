@@ -47,7 +47,7 @@ export default function Home() {
     {
       name: "Sarah Johnson",
       role: "Software Engineer at Google",
-      image: "/testimonial1.jpg",
+      image: "/testimonial1.JFIF",
       content:
         "Interview-Buddy helped me prepare for my technical interviews. The AI feedback was incredibly helpful!",
     },
