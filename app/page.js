@@ -47,7 +47,7 @@ export default function Home() {
     {
       name: "Sarah Johnson",
       role: "Software Engineer at Google",
-      image: "/testimonial1.JFIF",
+      image: "/testimonial1.jpg",
       content:
         "Interview-Buddy helped me prepare for my technical interviews. The AI feedback was incredibly helpful!",
     },
@@ -59,7 +59,7 @@ export default function Home() {
         "The custom questions and real-time feedback made all the difference in my interview preparation.",
     },
     {
-      name: "Emily Brown",
+      name: "Tyler Brown",
       role: "Data Scientist at Amazon",
       image: "/testimonial3.jpg",
       content:
@@ -371,6 +371,9 @@ export default function Home() {
         </div>
         <div className="border-t pt-8 text-center text-gray-600">
           © 2024 Interview-Buddy. All rights reserved.
+          <div className="mt-2">
+            Made with ❤️ by <a href="https://xaid.vercel.app" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Zaid Adil</a>
+          </div>
         </div>
       </footer>
     </div>
